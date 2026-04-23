@@ -3,6 +3,7 @@
 import { Stack } from "expo-router";
 import { CVProvider } from "../context/CVContext";
 
+
 export default function RootLayout() {
   return (
     <CVProvider>
@@ -28,6 +29,12 @@ export default function RootLayout() {
           name="personal-info"
           options={{
             title: "Información Personal",
+          }}
+        />
+        <Stack.Screen
+          name="photo"
+          options={{
+            title: "Foto de Perfil",
           }}
         />
         <Stack.Screen

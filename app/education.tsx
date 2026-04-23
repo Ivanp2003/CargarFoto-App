@@ -9,6 +9,8 @@ import {
   Alert,
   TouchableOpacity,
 } from "react-native";
+// [ICON_REPLACEMENT] Iconos替换为 @expo/vector-icons/Ionicons
+import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { InputField } from "../components/InputField";
 import { NavigationButton } from "../components/NavigationButton";
@@ -116,7 +118,8 @@ export default function EducationScreen() {
                   style={styles.deleteButton}
                   onPress={() => handleDelete(edu.id)}
                 >
-                  <Text style={styles.deleteButtonText}>✕</Text>
+                  {/* [ICON_REPLACEMENT] Botón de eliminar usando Ionicons */}
+                  <Ionicons name="close" size={20} color="#fff" />
                 </TouchableOpacity>
               </View>
             ))}
@@ -197,10 +200,5 @@ const styles = StyleSheet.create({
     backgroundColor: "#e74c3c",
     justifyContent: "center",
     alignItems: "center",
-  },
-  deleteButtonText: {
-    color: "#fff",
-    fontSize: 18,
-    fontWeight: "bold",
   },
 });
